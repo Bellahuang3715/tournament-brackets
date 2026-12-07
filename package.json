@@ -41,7 +41,7 @@
     "@storybook/addon-interactions": "8.6.19",
     "@storybook/addon-onboarding": "10.6.9",
     "@storybook/blocks": "8.6.19",
-    "@storybook/preset-create-react-app": "10.6.9",
+    "@storybook/preset-create-react-app": "10.6.10",
     "@storybook/react": "10.6.9",
     "@storybook/react-webpack5": "10.6.9",
     "@storybook/test": "8.6.19",
