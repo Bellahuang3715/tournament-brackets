@@ -42,7 +42,7 @@
     "@storybook/addon-onboarding": "10.6.9",
     "@storybook/blocks": "8.6.20",
     "@storybook/preset-create-react-app": "10.6.10",
-    "@storybook/react": "10.6.9",
+    "@storybook/react": "11.0.7",
     "@storybook/react-webpack5": "10.6.9",
     "@storybook/test": "8.6.20",
     "@testing-library/dom": "^10.4.0",
